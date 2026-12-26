@@ -1,0 +1,20 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'mg.parkour.mivoaravahy'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'mg.parkour.mivoaravahy'
+        minSdk 23        // Android 6.0
+        targetSdk 35
+        versionCode 1    // +1 à chaque mise à jour
+        versionName '1.0'
+    }
+    signingConfigs {
+        debug {          // clé de TEST fixe, pour mettre à jour sans désinstaller
+            storeFile file('test.keystore')
+            storePassword 'android'
+            keyAlias 'test'
+            keyPassword 'android'
+        }
+    }
+}
